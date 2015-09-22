@@ -1,1 +1,1 @@
-Welcome to the plant-molecualer-genetic-research wiki!
+   I am a tea breeding researcher in China. I like research tea molecuar genetics and relevant aspects in plant research domain. If you have anything need me to help, please write down your telephone or email to me, my email:xiangruikong@bioxxx.cn. Thanks!
